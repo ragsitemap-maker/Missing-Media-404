@@ -1,0 +1,380 @@
+msgid ""
+msgstr "Project-Id-Version: Missing Media 404 0.5.1\nLanguage: zh_TW\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%1$s pages · Page %2$s of %3$s"
+msgstr "共 %1$s 篇 · 第 %2$s／%3$s 頁"
+
+msgid "Action"
+msgstr "操作"
+
+msgid "Affected pages"
+msgstr "問題頁面清單"
+
+msgid "Ambiguous encoded path: verify manually"
+msgstr "路徑編碼不明確：請人工確認"
+
+msgid "Attachment reference could not be resolved"
+msgstr "無法解析媒體附件引用"
+
+msgid "Avoid theme error-page rendering for eligible missing-image requests."
+msgstr "符合條件的缺圖請求不再產生整個主題錯誤頁。"
+
+msgid "Cancel scan"
+msgstr "取消掃描"
+
+msgid "Cancel the scan and delete its results. This does not repair images."
+msgstr "取消掃描並刪除結果。這不會修復圖片。"
+
+msgid "Cannot safely inspect this path or its permissions"
+msgstr "無法安全檢查此路徑或其存取權限"
+
+msgid "Clear results"
+msgstr "清除結果"
+
+msgid "Clear scan results"
+msgstr "清除掃描結果"
+
+msgid "Confirm the change before continuing."
+msgstr "請先勾選確認，再繼續操作。"
+
+msgid "Confirmed missing"
+msgstr "已確認缺圖"
+
+msgid "Content exceeds the scan size limit"
+msgstr "內容超過單次掃描容量限制"
+
+msgid "Content structure exceeds the scan limit"
+msgstr "內容結構超過掃描限制"
+
+msgid "Custom field"
+msgstr "自訂欄位"
+
+msgid "Custom fields"
+msgstr "自訂欄位"
+
+msgid "Disabled"
+msgstr "已關閉"
+
+msgid "Dynamic image URL: verify manually"
+msgstr "動態圖片網址：請人工確認"
+
+msgid "Edit page"
+msgstr "編輯頁面"
+
+msgid "Enable lightweight 404 handling"
+msgstr "啟用輕量 404 處理"
+
+msgid "Enabled"
+msgstr "已開啟"
+
+msgid "Excluded by a media recovery integration"
+msgstr "已由圖片復原整合排除"
+
+msgid "Featured image"
+msgstr "特色圖片"
+
+msgid "File missing from local uploads"
+msgstr "本站上傳目錄中找不到檔案"
+
+msgid "Filter"
+msgstr "篩選"
+
+msgid "Find all pages using this image"
+msgstr "找出引用此圖的所有頁面"
+
+msgid "Find pages with missing local upload images. Run once, repair the results, then scan again when needed."
+msgstr "找出引用本站缺失圖片的文章與頁面。掃描一次、依清單修正，需要時再重新掃描。"
+
+msgid "Finished at"
+msgstr "完成時間"
+
+msgid "Five pages per batch. Keep this page open while scanning. Closing it stops after the current batch; reopen and resume. Nothing runs after completion."
+msgstr "每批 5 篇，掃描時請保持此頁開啟。關閉後會在目前批次結束時停止，可重新開啟繼續。完成後不再執行。"
+
+msgid "GET returns 10 bytes of plain text; HEAD returns no body."
+msgstr "GET 回傳 10 bytes 純文字；HEAD 不回傳內容。"
+
+msgid "Gallery has no explicit image IDs: verify manually"
+msgstr "相簿未指定圖片 ID：請人工確認"
+
+msgid "Handler unavailable"
+msgstr "處理程式尚未載入"
+
+msgid "Image locations"
+msgstr "圖片引用位置"
+
+msgid "Image URL"
+msgstr "圖片網址"
+
+msgid "Images / items"
+msgstr "圖片／項目數"
+
+msgid "Invalid setting. No changes were saved."
+msgstr "設定值無效，未儲存任何變更。"
+
+msgid "Keep the 404 status"
+msgstr "保留正確的 404 狀態"
+
+msgid "Lightweight responses for missing images, with an optional tool to find pages to repair."
+msgstr "自動為缺失圖片回傳輕量 404，並提供按需掃描工具，協助找出要修正的頁面。"
+
+msgid "Local uploads are unavailable or use another origin. Check the uploads configuration."
+msgstr "無法存取本站上傳目錄，或圖片網址使用其他網域。請檢查上傳設定。"
+
+msgid "Location in page"
+msgstr "頁面內的位置"
+
+msgid "Main feature setting saved."
+msgstr "主功能設定已儲存。"
+
+msgid "Main feature: lightweight 404 responses"
+msgstr "主功能：輕量 404 回應"
+
+msgid "Missing image scan"
+msgstr "缺圖掃描"
+
+msgid "Missing page/image pairs"
+msgstr "頁面中的缺圖數"
+
+msgid "Missing-image requests do not write scan results or log files."
+msgstr "缺圖請求不會寫入掃描結果或紀錄檔。"
+
+msgid "More than 1,000 image references: verify the remainder"
+msgstr "圖片引用超過 1,000 個：請確認其餘項目"
+
+msgid "More than 2,000 custom fields: verify the remainder"
+msgstr "自訂欄位超過 2,000 個：請確認其餘項目"
+
+msgid "Needs manual review"
+msgstr "需人工確認"
+
+msgid "Next"
+msgstr "下一頁"
+
+msgid "No matching results in the scanned content."
+msgstr "已掃描的內容中沒有符合條件的結果。"
+
+msgid "No scan yet"
+msgstr "尚未掃描"
+
+msgid "No visitor logging"
+msgstr "不記錄訪客請求"
+
+msgid "On by default. Works automatically without running a scan. Turning it off restores the site's normal 404 handling; the scan tool remains available."
+msgstr "預設開啟，無須先掃描就會自動運作。關閉後恢復網站原本的 404 處理；缺圖掃描仍可使用。"
+
+msgid "One-time content scan"
+msgstr "一次性內容掃描"
+
+msgid "Only confirmed missing images in this site's local uploads directory, after the request reaches WordPress. Existing images, ordinary page 404s, external/CDN images and dynamic image URLs keep their original handling."
+msgstr "只處理已進入 WordPress、且確認不存在的本站上傳圖片。正常圖片、一般網頁 404、外部／CDN 圖片及動態圖片網址，沿用原有處理方式。"
+
+msgid "Open missing image scan"
+msgstr "開啟缺圖掃描"
+
+msgid "Overview"
+msgstr "總覽"
+
+msgid "Page"
+msgstr "文章／頁面"
+
+msgid "Pages needing review"
+msgstr "需人工確認的頁面"
+
+msgid "Pages scanned"
+msgstr "已掃描頁面"
+
+msgid "Pages with missing images"
+msgstr "有缺圖的頁面"
+
+msgid "Plugin sections"
+msgstr "外掛功能"
+
+msgid "Post content"
+msgstr "文章內容"
+
+msgid "Previous"
+msgstr "上一頁"
+
+msgid "Replace the previous scan results with a new scan."
+msgstr "以本次新掃描取代上次結果。"
+
+msgid "Reset"
+msgstr "重設"
+
+msgid "Result"
+msgstr "結果"
+
+msgid "Result pages"
+msgstr "結果分頁"
+
+msgid "Results are a snapshot. Edits, new posts and restored files require another scan. Theme templates, JavaScript, external CSS and custom fields containing only image IDs are outside this scan."
+msgstr "結果是掃描當時的快照。修改內容、新增文章或補回圖片後，請重新掃描。主題範本、JavaScript、外部 CSS，以及只存圖片 ID 的自訂欄位不在範圍內。"
+
+msgid "Results unavailable. Reload and try again."
+msgstr "無法讀取結果，請重新載入後再試。"
+
+msgid "Resume scan"
+msgstr "繼續掃描"
+
+msgid "Reusable block"
+msgstr "可重複使用區塊"
+
+msgid "Reusable block could not be resolved"
+msgstr "無法解析可重複使用區塊"
+
+msgid "Run a one-time content scan when you need missing-image paths, source pages and editing links. Starting, cancelling or clearing a scan does not change the main feature switch."
+msgstr "需要缺圖路徑、來源文章與編輯連結時，再執行一次性內容掃描。開始、取消或清除掃描，都不會改變主功能開關。"
+
+msgid "Save setting"
+msgstr "儲存設定"
+
+msgid "Scan cancelled — partial results"
+msgstr "掃描已取消 — 僅保留部分結果"
+
+msgid "Scan complete"
+msgstr "掃描完成"
+
+msgid "Scan incomplete"
+msgstr "掃描尚未完成"
+
+msgid "Scan paused. Reload this page, then resume. Completed batches are saved."
+msgstr "掃描已暫停。請重新載入此頁後繼續，已完成的批次已保存。"
+
+msgid "Scan progress"
+msgstr "掃描進度"
+
+msgid "Scan storage is unavailable. Check database access. The main feature setting is unchanged."
+msgstr "掃描儲存區無法使用，請檢查資料庫存取權限。主功能開關設定不受影響。"
+
+msgid "Scanning in small batches. Keep this page open."
+msgstr "正在分批掃描，請保持此頁開啟。"
+
+msgid "Scans published posts and pages, featured images, and image URLs in Elementor and custom fields. Only local uploads are checked; frontend pages are not loaded."
+msgstr "檢查已發佈的文章與頁面、特色圖片，以及 Elementor／自訂欄位中的圖片網址。只查本站上傳圖片，不載入前台頁面。"
+
+msgid "Skip the full error page"
+msgstr "省去完整錯誤頁渲染"
+
+msgid "Start a scan to find affected pages."
+msgstr "開始掃描後，這裡會列出需要修正的頁面。"
+
+msgid "Start scan"
+msgstr "開始掃描"
+
+msgid "Supporting tool: find pages to repair"
+msgstr "輔助工具：找出需要修正的頁面"
+
+msgid "The operation could not be completed. A scan may be busy or storage unavailable. Reload and try again."
+msgstr "操作未完成，可能有另一個批次正在執行，或無法存取儲存空間。請重新載入後再試。"
+
+msgid "The security check failed. Reload the page and try again."
+msgstr "安全驗證失敗，請重新載入頁面後再試。"
+
+msgid "The setting could not be saved. Reload and try again."
+msgstr "無法儲存設定，請重新載入後再試。"
+
+msgid "Title or image path"
+msgstr "標題或圖片路徑"
+
+msgid "URL contains credentials: verify manually"
+msgstr "網址含登入資訊：請人工確認"
+
+msgid "Untitled or deleted page"
+msgstr "無標題或已刪除的頁面"
+
+msgid "Use the form to make this change."
+msgstr "請使用表單進行變更。"
+
+msgid "Verify manually"
+msgstr "請人工確認"
+
+msgid "View image locations"
+msgstr "查看缺圖位置"
+
+msgid "View page"
+msgstr "查看頁面"
+
+msgid "Visitor 404 requests do not record files or database rows. There is no scheduled scan."
+msgstr "訪客的 404 請求不會寫入紀錄檔或資料庫，也沒有定時掃描。"
+
+msgid "What this feature handles"
+msgstr "作用範圍"
+
+msgid "When WordPress confirms that a local upload image is missing, return a short 404 response without rendering the full theme error page."
+msgstr "當 WordPress 確認本站上傳圖片不存在時，直接回傳簡短的 404 回應，省去完整的主題錯誤頁渲染。"
+
+msgid "WordPress startup still runs. This feature reduces error-page rendering; it does not restore or replace missing images."
+msgstr "WordPress 基礎啟動仍會執行。此功能減少的是錯誤頁渲染，不會補回或替換缺少的圖片。"
+
+msgid "You cannot manage this plugin."
+msgstr "你沒有管理此外掛的權限。"
+
+msgid "Select pages or items, then try again. No changes were saved."
+msgstr "請勾選頁面或項目後再試一次，尚未儲存任何變更。"
+
+msgid "Invalid selection. No changes were saved."
+msgstr "選取項目無效，尚未儲存任何變更。"
+
+msgid "Restore selected items"
+msgstr "恢復勾選項目"
+
+msgid "Ignore selected items"
+msgstr "忽略勾選項目"
+
+msgid "Restore items on selected pages"
+msgstr "恢復勾選頁面的項目"
+
+msgid "Ignore current items on selected pages"
+msgstr "忽略勾選頁面的目前項目"
+
+msgid "Select all on this page"
+msgstr "全選本頁"
+
+msgid "Ignore list updated."
+msgstr "忽略清單已更新。"
+
+msgid "Nothing changed. The scan or selection may have changed, or storage is busy. Reload and try again."
+msgstr "未變更任何項目。掃描或選取內容可能已改變，或儲存區正忙碌，請重新載入後再試。"
+
+msgid "Select item: %s"
+msgstr "選取項目：%s"
+
+msgid "Ignored at: %s"
+msgstr "忽略時間：%s"
+
+msgid "Ignored pages and items"
+msgstr "已忽略的頁面與項目"
+
+msgid "Restore all recorded items on selected pages, or open a page to restore individual items."
+msgstr "可恢復勾選頁面的所有忽略紀錄，或開啟明細只恢復個別項目。"
+
+msgid "Selecting a page ignores all its current missing and review items, including items outside this filter. Open image locations to select individual items. New findings remain visible."
+msgstr "勾選頁面會忽略該頁目前所有缺圖與待確認項目，包含篩選條件外的項目。若只想忽略個別項目，請開啟缺圖位置。之後新增的問題仍會提醒。"
+
+msgid "All items"
+msgstr "全部項目"
+
+msgid "No ignored items match this filter."
+msgstr "沒有符合篩選條件的已忽略項目。"
+
+msgid "Select page: %s"
+msgstr "選取頁面：%s"
+
+msgid "View ignored items"
+msgstr "查看已忽略項目"
+
+msgid "Ignored items"
+msgstr "已忽略"
+
+msgid "Ignored items stay here after rescanning or clearing scan results. These are saved snapshots, not proof that an image was repaired. Restoring makes matching current results visible; run a scan if results were cleared."
+msgstr "重新掃描或清除掃描結果後，忽略紀錄仍會保留。這裡保存的是忽略時的快照，不代表圖片已修復。恢復後會重新顯示目前掃描中符合的項目；若已清除結果，請再掃描一次。"
+
+msgid "Scan totals include ignored items. The affected-pages list hides ignored items. Ignoring never changes lightweight 404 handling."
+msgstr "上方掃描統計包含已忽略項目；問題頁面清單會隱藏已忽略項目。忽略操作不會改變輕量 404 處理。"
+
+msgid "Cancel the scan and delete its results. Ignored items are kept. This does not repair images."
+msgstr "取消掃描並刪除結果，保留已忽略紀錄。這不會修復圖片。"
+
+msgid "Image URLs use the current site address and saved paths, without query parameters or login information. Items without an image URL show their review reason."
+msgstr "圖片網址由目前網站位址與已存路徑組成，不含查詢參數或登入資訊。沒有圖片網址的項目會顯示需確認的原因。"
